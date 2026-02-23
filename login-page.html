@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="min-h-screen bg-gray-100 flex flex-col overflow-x-hidden">
+
+  <header class="sticky top-0 z-50">
+    <nav class="h-20 bg-[#FBFBFB] flex items-center justify-between px-4 md:px-10 shadow-lg">
+      <div class="logo">
+        <img src="logo.2b0e468a.svg" alt="Carmucho Logo" class="h-12">
+      </div>
+
+      <ul class="hidden lg:flex gap-6 text-[#262626] font-medium">
+        <li><a href="#" class="hover:text-orange-500 transition">Home</a></li>
+        <li><a href="#" class="hover:text-orange-500 transition">About Us</a></li>
+        <li><a href="#" class="hover:text-orange-500 transition">Register As Car Owner</a></li>
+        <li><a href="#" class="hover:text-orange-500 transition">Register As Car Renter</a></li>
+        <li><a href="#" class="hover:text-orange-500 transition">Contact Us</a></li>
+      </ul>
+
+      <div class="hidden lg:flex gap-4">
+        <button class="bg-white px-4 py-2 rounded border border-[#FF6700] text-[#FF6700] font-bold hover:bg-[#FF6700] hover:text-white transition">
+          Car Owner Login
+        </button>
+        <button class="bg-[#FF6700] text-white px-4 py-2 rounded font-bold hover:bg-orange-600 transition">
+          Car Renter Login
+        </button>
+      </div>
+
+      <div class="lg:hidden">
+        <i class="fa-solid fa-bars text-2xl text-[#FF6700]"></i>
+      </div>
+    </nav>
+  </header>
+
+  <main class="relative flex-grow flex items-center justify-center min-h-[600px]">
+    <div class="absolute inset-0 z-0">
+      <img src="https://i.ibb.co/4Nf1yVf/parking-lot.jpg" alt="Background" class="h-full w-full object-cover">
+    </div>
+
+    <div class="relative z-10 w-full max-w-md p-6">
+      <div class="bg-white rounded-lg shadow-2xl p-8">
+        <h2 class="text-2xl font-semibold mb-6 text-gray-800">Login</h2>
+
+        <label class="block mb-2 text-gray-600 text-sm">Country Code</label>
+        <select class="w-full mb-4 p-3 border rounded-md focus:outline-none focus:ring-2 focus:ring-orange-500">
+          <option value="+1">+1 (CAN / USA)</option>
+          <option value="+91">+91 (IND)</option>
+          <option value="+44">+44 (UK)</option>
+        </select>
+
+        <label class="block mb-2 text-gray-600 text-sm">Phone Number</label>
+        <input type="text" placeholder="Your Phone Number" class="w-full mb-4 p-3 border rounded-md focus:outline-none focus:ring-2 focus:ring-orange-500">
+
+        <p class="text-sm text-gray-500 mb-6">Please enter your phone number to receive OTP code</p>
+
+        <button class="w-full bg-orange-500 hover:bg-orange-600 text-white font-semibold py-3 rounded-md transition-colors">
+          Continue
+        </button>
+
+        <p class="text-center mt-4 text-gray-600">Don't have an Account? <a href="#" class="text-orange-500 font-medium">Sign up</a></p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-gradient-to-b from-[#0b0b0b] to-[#121212] text-white px-4 py-10 w-full">
+    <div class="max-w-[1400px] mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
+      <div>
+        <h3 class="text-lg font-semibold mb-6 border-b border-orange-500 w-fit pb-1">Policies</h3>
+        <ul class="space-y-3 text-sm text-gray-300">
+          <li class="hover:text-orange-500 cursor-pointer transition">Privacy Policy</li>
+          <li class="hover:text-orange-500 cursor-pointer transition">Terms & Condition</li>
+          <li class="hover:text-orange-500 cursor-pointer transition">Refund Policy</li>
+          <li class="hover:text-orange-500 cursor-pointer transition">Cookie Policy</li>
+          <li class="hover:text-orange-500 cursor-pointer transition">FAQ</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-lg font-semibold mb-6 border-b border-orange-500 w-fit pb-1">Contact Info</h3>
+        <ul class="space-y-5 text-sm text-gray-300">
+          <li class="flex gap-4 items-start">
+            <i class="fa-solid fa-location-dot text-orange-500 mt-1"></i>
+            <span>12200 West Colonial Drive, Suite 300B, Winter Garden, FL 34787, USA</span>
+          </li>
+          <li class="flex gap-4 items-center">
+            <i class="fa-solid fa-phone text-orange-500"></i>
+            <span>+1 6892044377</span>
+          </li>
+          <li class="flex gap-4 items-center">
+            <i class="fa-solid fa-envelope text-orange-500"></i>
+            <span>info@carmucho.com</span>
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-lg font-semibold mb-6 border-b border-orange-500 w-fit pb-1">Social Network</h3>
+        <div class="flex gap-3 flex-wrap">
+          <div class="social flex items-center justify-center h-9 w-9 bg-[#262626] text-[#FF6700] rounded-md cursor-pointer hover:bg-white hover:scale-110 transition-all duration-300"><i class="fab fa-facebook-f"></i></div>
+          <div class="social flex items-center justify-center h-9 w-9 bg-[#262626] text-[#FF6700] rounded-md cursor-pointer hover:bg-white hover:scale-110 transition-all duration-300"><i class="fab fa-twitter"></i></div>
+          <div class="social flex items-center justify-center h-9 w-9 bg-[#262626] text-[#FF6700] rounded-md cursor-pointer hover:bg-white hover:scale-110 transition-all duration-300"><i class="fab fa-linkedin-in"></i></div>
+          <div class="social flex items-center justify-center h-9 w-9 bg-[#262626] text-[#FF6700] rounded-md cursor-pointer hover:bg-orange-500 hover:text-white hover:scale-110 transition-all duration-300"><i class="fab fa-instagram"></i></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="border-t border-gray-800 mt-10"></div>
+    <div class="text-center py-6 text-sm text-gray-400">
+      Copyrights 2024 – All rights reserved by CarMucho, Inc.
+      Website designed by <span class="text-orange-500 hover:underline cursor-pointer">FODUU</span>.
+    </div>
+  </footer>
+</body>
+</html>

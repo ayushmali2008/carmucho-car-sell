@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CarMucho Responsive Website</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+</head>
+
+<body class="bg-white text-gray-800">
+
+  <header>
+    <nav class="h-20 bg-[#FBFBFB] flex items-center justify-between px-4 md:px-10 shadow-lg  mb-[-14px]   
+    
+    ">
+      <div class="logo">
+        <img src="logo.2b0e468a.svg" alt="Carmucho Logo" class="h-12">
+      </div>
+
+      <ul class="hidden lg:flex gap-6 text-[#262626] font-medium">
+        <li><a href="#" class="hover:text-orange-500 transition">Home</a></li>
+        <li><a href="#" class="hover:text-orange-500 transition">About Us</a></li>
+        <li><a href="login-page.html" class="hover:text-orange-500 transition">Register As Car Owner</a></li>
+        <li><a href="./login-page.html" class="hover:text-orange-500 transition">Register As Car Renter</a></li>
+        <li><a href="login-page.html" class="hover:text-orange-500 transition">Contact Us</a></li>
+      </ul>
+
+      <div class="hidden lg:flex gap-4">
+        <button class="bg-white px-4 py-2 rounded border border-[#FF6700] text-[#FF6700] font-bold hover:bg-[#FF6700] hover:text-white transition">
+          Car Owner Login
+        </button>
+        <button class="bg-[#FF6700] text-white px-4 py-2 rounded font-bold hover:bg-orange-600 transition">
+          Car Renter Login
+        </button>
+      </div>
+
+      <div class="lg:hidden">
+        <i class="fa-solid fa-bars text-2xl text-[#FF6700]"></i>
+      </div>
+    </nav>
+  </header>
+
+  <div class="w-full relative mt-4">
+    <div class="swiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div class=" overflow-hidden h-56 sm:h-64 md:h-80 lg:h-[500px] flex justify-center items-center">
+            <img src="./img-1.webp" class="w-full h-full object-cover" alt="">
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class=" overflow-hidden h-56 sm:h-64 md:h-80 lg:h-[500px] flex justify-center items-center">
+            <img src="./img-2.webp" class="w-full h-full object-cover" alt="">
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class=" overflow-hidden h-56 sm:h-64 md:h-80 lg:h-[500px] flex justify-center items-center">
+            <img src="./img-3.webp" class="w-full h-full object-cover" alt="">
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class=" overflow-hidden h-56 sm:h-64 md:h-80 lg:h-[500px] flex justify-center items-center">
+            <img src="./img-4.webp" class="w-full h-full object-cover" alt="">
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class=" overflow-hidden h-56 sm:h-64 md:h-80 lg:h-[500px] flex justify-center items-center">
+            <img src="./img-5.webp" class="w-full h-full object-cover" alt="">
+          </div>
+        </div>
+      </div>
+
+      <div class="swiper-pagination mt-4"></div>
+
+      <button class="swiper-button-prev absolute left-2 top-1/2 -translate-y-1/2 w-10 h-10 bg-white border border-orange-600 rounded-full flex justify-center items-center hover:bg-orange-600 hover:text-white text-[#FF6700] transition"></button>
+      <button class="swiper-button-next absolute right-2 top-1/2 -translate-y-1/2 w-10 h-10 bg-white border border-orange-600 rounded-full flex justify-center items-center hover:bg-orange-600 hover:text-white text-[#FF6700] transition"></button>
+    </div>
+  </div>
+
+  <section class="bg-[#FF6700] py-12 px-4">
+    <div class="max-w-7xl mx-auto flex flex-col lg:flex-row gap-6 justify-between">
+
+      <div class="flex flex-col w-full lg:w-1/2">
+        <label class="text-white font-bold mb-2">Your Pickup Location</label>
+        <input type="text" placeholder="Enter Airport, City, Hotel, or Address"
+          class="w-full h-14 pl-4 rounded outline-none text-black text-sm sm:text-base">
+      </div>
+
+      <div class="flex flex-col w-full lg:w-1/2">
+        <label class="text-white font-bold mb-2">Your Drop Location</label>
+        <input type="text" placeholder="Enter Airport, City, Hotel, or Address"
+          class="w-full h-14 pl-4 rounded outline-none text-black text-sm sm:text-base">
+      </div>
+    </div>
+
+    <div class="mt-8 max-w-7xl mx-auto flex flex-col lg:flex-row items-start lg:items-end gap-4 lg:gap-6">
+      <div class="flex flex-col sm:flex-row gap-4 lg:gap-6 w-full lg:w-auto">
+
+        <div class="flex flex-col w-full sm:w-auto">
+          <label class="text-white font-semibold mb-1">Trip Starting From</label>
+          <div class="flex w-full sm:w-auto">
+            <input type="date" class="h-12 w-full sm:w-[160px] px-3 rounded-l-md outline-none">
+            <select class="h-12 w-full sm:w-[120px] px-3 rounded-r-md border-l outline-none">
+              <option>01:00 am</option>
+              <option>02:00 am</option>
+              <option>03:00 am</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="flex flex-col w-full sm:w-auto">
+          <label class="text-white font-semibold mb-1">Trip Ending At</label>
+          <div class="flex w-full sm:w-auto">
+            <input type="date" class="h-12 w-full sm:w-[160px] px-3 rounded-l-md outline-none">
+            <select class="h-12 w-full sm:w-[120px] px-3 rounded-r-md border-l outline-none">
+              <option>01:00 am</option>
+              <option>02:00 am</option>
+              <option>03:00 am</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <button class="h-12 px-8 text-white bg-[#FF6700] font-bold text-lg rounded-md border-2 border-white hover:bg-orange-600 transition w-full lg:w-auto">
+        Search Your Dream Car
+      </button>
+    </div>
+  </section>
+
+  <section class="max-w-7xl mx-auto px-4 py-16">
+    <h1 class="text-3xl sm:text-4xl font-bold text-center mb-12">
+      Browse Cars By <span class="text-orange-500">Destination on CarMucho</span>
+    </h1>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-6">
+      <div class="bg-white rounded-xl shadow-md p-4">
+        <img src="orland.webp" class="w-full h-40 object-cover rounded-lg">
+        <p class="text-center font-semibold mt-4">Orlando</p>
+      </div>
+      <div class="bg-white rounded-xl shadow-md p-4">
+        <img src="tampa.webp" class="w-full h-40 object-cover rounded-lg">
+        <p class="text-center font-semibold mt-4">Tampa</p>
+      </div>
+      <div class="bg-white rounded-xl shadow-md p-4">
+        <img src="miami.webp" class="w-full h-40 object-cover rounded-lg">
+        <p class="text-center font-semibold mt-4">Miami/Fort Lauderdale</p>
+      </div>
+      <div class="bg-white rounded-xl shadow-md p-4">
+        <img src="one.webp" class="w-full h-40 object-cover rounded-lg">
+        <p class="text-center font-semibold mt-4">Albany NY</p>
+      </div>
+      <div class="bg-white rounded-xl shadow-md p-4 relative">
+        <img src="albany.webp" class="w-full h-40 object-cover rounded-lg opacity-70">
+        <div class="absolute inset-4 bg-black/50 rounded-lg flex items-center justify-center">
+          <span class="text-white text-xl font-bold">Coming Soon!</span>
+        </div>
+        <p class="text-center font-semibold mt-4">Toronto</p>
+      </div>
+      <div class="bg-white rounded-xl shadow-md p-4 relative">
+        <img src="two.webp" class="w-full h-40 object-cover rounded-lg opacity-70">
+        <div class="absolute inset-4 bg-black/50 rounded-lg flex items-center justify-center">
+          <span class="text-white text-xl font-bold">Coming Soon!</span>
+        </div>
+        <p class="text-center font-semibold mt-4">Vancouver</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-gradient-to-b from-[#0b0b0b] to-[#121212] text-white px-4 py-10">
+    <div class="max-w-[1400px] mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
+      <div>
+        <h3 class="text-lg font-semibold mb-6">Policies</h3>
+        <ul class="space-y-3 text-sm text-gray-300">
+          <li class="hover:text-orange-500 cursor-pointer transition">Privacy Policy</li>
+          <li class="hover:text-orange-500 cursor-pointer transition">Terms & Condition</li>
+          <li class="hover:text-orange-500 cursor-pointer transition">Refund Policy</li>
+          <li class="hover:text-orange-500 cursor-pointer transition">Cookie Policy</li>
+          <li class="hover:text-orange-500 cursor-pointer transition">FAQ</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-lg font-semibold mb-6">Contact Info</h3>
+        <ul class="space-y-5 text-sm text-gray-300">
+          <li class="flex gap-4 items-start">
+            <i class="fa-solid fa-location-dot text-orange-500 mt-1"></i>
+            <span  class="  hover:text-orange-500 cursor-pointer transition   ">12200 West Colonial Drive, Suite 300B, Winter Garden, FL 34787, USA</span>
+          </li>
+          <li class="flex gap-4 items-center">
+            <i class="fa-solid fa-phone text-orange-500    "></i>
+            <span    class="  hover:text-orange-500 cursor-pointer transition  "  >+1 6892044377</span>
+          </li>
+          <li class="flex gap-4 items-center">
+            <i class="fa-solid fa-envelope text-orange-500       "></i>
+            <span  class="  hover:text-orange-500 cursor-pointer transition"   >info@carmucho.com</span>
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-lg font-semibold mb-6">Social Network</h3>
+        <div class="flex gap-3 flex-wrap    ">
+          <div class="social flex items-center justify-center h-9 w-9 bg-[#262626] text-[#FF6700] rounded-md cursor-pointer hover:bg-white hover:scale-110 transition-all duration-300    "><i class="fab fa-facebook-f"></i></div>
+          <div class="social flex items-center justify-center h-9 w-9 bg-[#262626] text-[#FF6700] rounded-md cursor-pointer hover:bg-white hover:scale-110 transition-all duration-300"><i class="fab fa-twitter"></i></div>
+          <div class="social flex items-center justify-center h-9 w-9 bg-[#262626] text-[#FF6700] rounded-md cursor-pointer hover:bg-white hover:scale-110 transition-all duration-300"><i class="fab fa-linkedin-in"></i></div>
+          <div class="social flex items-center justify-center h-9 w-9 bg-[#262626] text-[#FF6700] rounded-md cursor-pointer hover:bg-white hover:scale-110 transition-all duration-300"><i class="fab fa-instagram"></i></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="border-t border-gray-800 mt-10"></div>
+    <div class="text-center py-6 text-sm text-gray-400">
+      Copyrights 2024 – All rights reserved by CarMucho, Inc.
+      Website designed by <span class="text-orange-500 hover:underline cursor-pointer">FODUU</span>.
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+  <script>
+    const swiper = new Swiper(".swiper", {
+      loop: true,
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+
+       autoplay: {
+      delay: 3000, 
+      disableOnInteraction: false, 
+    },
+
+
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+    });
+  </script>
+
+</body>
+</html>
